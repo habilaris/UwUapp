@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Inter", sans-serif;
+    color: #FFFFFF;
+    background: linear-gradient(45deg, #8E3B5B 0%, #A5456A 100%);
+    display: flex;
+    height: 100dvh;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* border: 2px solid rgb(255, 255, 255); */
+}
+
+
+.SignUp {
+    /* border: 2px solid rgb(255, 255, 255); */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.inputs_container {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+
+    border: 1px solid white;
+    background: hsla(0, 0%, 100%, 0.2);
+    /* filter: blur(2px); */
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.user-cont, .email-cont, .pass-cont, .cpass-cont {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+input[type="text"], input[type="password"], input[type="email"]  {
+    border: none;
+    outline: none;
+    border-radius: 15px;
+    box-shadow: inset 0px 4px 5px hsl(0, 0%, 0%, 0.25) ;
+    height: 28px;
+    width: 280px;
+    caret-color: #8E3B5B;
+
+
+    padding-top: 3px;
+    padding-bottom: 2px;
+    padding-left: 26px;
+}
+
+form label {
+    padding-left: 10px;
+    margin-bottom: 6px;
+}
+
+
+#pink_hair_girl {
+    width: 355px;
+}
+
+#User_icon {
+    height: 80px;
+}
+
+
+h1 { /* Sign Up Heading */
+    /* text-align: center; */
+    margin: 10px 0;
+}
+
+#agreement { /* Checkbox */
+    margin-right: 7px;
+    position: relative;
+    top: 2px;
+    /* border: none;     */
+    caret-color: #8E3B5B;
+    cursor: pointer;
+}
+
+#agreement-label {
+    cursor: pointer;
+    margin: 10px 0px;
+    font-size: 14px;
+}
+
+#agreement-label > a {
+    color: #FDF5AE;
+    display: inline;
+}
+
+
+/* a {
+    display: block;
+    text-decoration: none;
+    color: #FFFFFF;
+    background: #FDF5AE;
+    padding: 20px;
+} */
+
+button {
+    cursor: pointer;
+    display: block;
+    padding: 10px 20px;
+    color: #A5456A;
+    background: #DBC777;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+    margin-top: 10px;
+
+    /* box-shadow: 0 4px 4px hsl(0, 0%, 10%, 0.2); */
+
+    &:hover {
+        background: #FDF5AE;
+    }
+}
